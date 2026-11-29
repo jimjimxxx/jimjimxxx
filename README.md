@@ -7,7 +7,7 @@ Statistics & Data Science undergraduate at National Cheng Kung University (Taiwa
 - **Deepfake detection and media forensics**: audio content provenance, and detectors that must hold up under lossy channels and new generators.
 - **Multimodal machine learning**: computer vision and audio, e.g. defect detection from paired RGB and thermal images.
 - **Robust and trustworthy ML evaluation**: distribution shift, calibration at a fixed false-positive rate, and LLM behaviour under user pressure.
-- **Statistics for ML experiments**: experimental design, regression and mixed-effects models, bootstrap, pre-registration.
+- **Statistics for ML experiments**: experimental design, regression, bootstrap, pre-registration.
 - **Applied ML in finance**: fraud detection and backtest overfitting.
 
 Most of my projects are small controlled experiments, each with a pre-registered plan and a control condition that should not move.
