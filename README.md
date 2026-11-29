@@ -25,7 +25,8 @@ Most of my projects are small controlled experiments, each with a pre-registered
 
 - **NYCU ACVLab** (media forensics), undergraduate researcher, 2026–present. I extend a content-provenance method from images to speech and test how it holds up under lossy channels (MP3, AAC, Opus, telephone), neural codec resynthesis and partial edits. The method is unpublished lab work, so its code is not public yet.
 - **NCKU NetAI Lab**, capstone project, 2026–present. Multimodal detection of social-media posts that lure people into buying e-cigarettes and vape pods, aimed at running on a phone or as a browser extension. Currently collecting data and setting up the evaluation.
+- [overfitlens](https://github.com/jimjimxxx/overfitlens): national student AI-fintech competition in Taiwan (2026), one of 10 finalists out of about 200 teams. The final is on 11 December 2026.
 - [fintech-campus-fraud](https://github.com/jimjimxxx/fintech-campus-fraud): team entry in a national student fintech competition in Taiwan (2026), finalist, Merit Award. Proof of concept that ranks transfer alerts by expected loss (fraud probability × amount) on synthetic data.
-- AI CUP 2026, solar-panel defect detection from paired RGB and thermal images. Code will be released after the competition closes.
+- AI CUP 2026, solar-panel defect detection from paired RGB and thermal images: currently 15th of 336 teams on the public leaderboard (provisional; the final private ranking is published in January 2027). Code will be released after the competition closes.
 
 Contact: xj741236985@gmail.com
