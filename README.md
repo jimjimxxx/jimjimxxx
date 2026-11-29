@@ -16,6 +16,7 @@ Most of my projects are small controlled experiments, each with a pre-registered
 
 | Project | What it asks |
 |---|---|
+| [llm-pushback](https://github.com/jimjimxxx/llm-pushback) | When a user disagrees with a correct answer, do small open LLMs switch to the user's wrong one? They did on about half of 3,500+ items. Claiming expertise made it worse, and adding a reason moved two models in opposite directions. Pre-registered factorial design with a neutral control, power analysis from a pilot, item-level mixed-effects models, and a regression study of which items give way. |
 | [overfitlens](https://github.com/jimjimxxx/overfitlens) | Is the best of many backtested trading rules skill or luck? It logs every rule tried, then applies a luck threshold, White's Reality Check and the probability of backtest overfitting. Two independent implementations (Python and JavaScript) agree to within 1e-13. |
 | [llm-agent-market-sim](https://github.com/jimjimxxx/llm-agent-market-sim) | Pre-registered simulation of 28 small-LLM investors trading masked Taiwanese stocks for 120 days. The agents showed the *reverse* of the disposition effect, and giving them memory moved them halfway back toward neutral. |
 | [traffic-flow-bench](https://github.com/jimjimxxx/traffic-flow-bench) | Kaggle Traffic Flow Bench (2026 IEEE Big Data): freeway state reconstruction and route-flow estimation. I wrote down the expected score before every submission, and most of what I learned came from working out why my local validation disagreed with the leaderboard. |
